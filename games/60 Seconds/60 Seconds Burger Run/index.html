@@ -1,0 +1,74 @@
+<Module>
+
+<!-- Ultimate Game Stash file--> 
+<!-- For the regularly updating doc go to https://docs.google.com/document/d/1_FmH3BlSBQI7FGgAQL59-ZPe8eCxs35wel6JUyVaG8Q/ -->
+
+<ModulePrefs title="Google.com" />
+<Content type="html"><![CDATA[
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="x-ua-compatible" content="ie=edge">
+    <meta name="viewport" content="initial-scale=1, maximum-scale=1, user-scalable=no, shrink-to-fit=no" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/AndreajnRcm4/b398dl2h74v@9a23fbb2373d743a564873251cbb57736ebc1f73/style.css" type="text/css" />
+    <style>
+        html, body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            background-color: #000;
+        }
+        #gameContainer {
+            width: 100%;
+            height: 100%;
+            position: relative;
+        }
+        #gameObject, #gameEmbed {
+            width: 100%;
+            height: 100%;
+        }
+    </style>
+</head>
+<body>
+<script src="https://cdn.jsdelivr.net/gh/u-cvlassrom-y/google@main/ruffle.js"></script>
+
+<div id="gameContainer">
+    <object id="gameObject" width="800" height="600">
+        <param name="movie" value="https://cdn.jsdelivr.net/gh/gamelist1990/Interstellar@9318db26a2fdc0fc0b7ddaba17c08a027304277b/public/play/60-second-burger-run/60secondsburgerrun.swf">
+        <embed src="https://cdn.jsdelivr.net/gh/gamelist1990/Interstellar@9318db26a2fdc0fc0b7ddaba17c08a027304277b/public/play/60-second-burger-run/60secondsburgerrun.swf" id="gameEmbed" width="800" height="600">
+    </object>
+</div>
+
+<script>
+    const container = document.getElementById("gameContainer");
+    const swfObject = document.getElementById("gameObject");
+
+    const naturalWidth = 800;  // Original SWF width
+    const naturalHeight = 600; // Original SWF height
+
+    function scaleGame() {
+        const scaleX = window.innerWidth / naturalWidth;
+        const scaleY = window.innerHeight / naturalHeight;
+        const scale = Math.min(scaleX, scaleY); // maintain aspect ratio
+
+        swfObject.style.transform = `scale(${scale})`;
+        swfObject.style.transformOrigin = "top left";
+
+        // Center it
+        swfObject.style.position = "absolute";
+        swfObject.style.left = `50%`;
+        swfObject.style.top = `50%`;
+        swfObject.style.marginLeft = `-${naturalWidth/2}px`;
+        swfObject.style.marginTop = `-${naturalHeight/2}px`;
+    }
+
+    window.addEventListener("load", scaleGame);
+    window.addEventListener("resize", scaleGame);
+</script>
+
+</body>
+</html>
+]]></Content>
+</Module>
