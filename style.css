@@ -1,0 +1,134 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0f2027 0%, #203a43 50%, #2c5364 100%);
+  background-attachment: fixed; /* keeps gradient from moving on scroll */
+  color: #fff;
+  text-align: center;
+}
+
+.page {
+  padding: 2rem;
+  font-family: 'Poppins', sans-serif;
+}
+
+header {
+  font-size: 5rem;
+  margin-bottom: 1rem;
+  font-family: 'Poppins', sans-serif;
+}
+
+button {
+  padding: 0.7rem 1.2rem;
+  margin: 0.5rem;
+  font-size: 1rem;
+  background: #3498db;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+  font-family: 'Poppins', sans-serif;
+}
+
+button:hover {
+  background: #2980b9;
+}
+
+.game-list, .folder-games {
+  font-family: 'Poppins', sans-serif;
+}
+
+.game-card {
+  background: #222;
+  color: #fff;
+  padding: 1rem;
+  border-radius: 8px;
+  width: 180px;
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+}
+
+.game-card:hover {
+  transform: scale(1.05);
+}
+
+iframe {
+  width: 90%;
+  height: 500px;
+  margin-top: 2rem;
+  border: none;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+  transition: width 0.3s ease, height 0.3s ease;
+}
+
+/* Fullscreen */
+iframe:fullscreen,
+iframe:-webkit-full-screen,
+iframe:-moz-full-screen {
+  width: 100vw;
+  height: 100vh;
+  border-radius: 0;
+  margin: 0;
+  box-shadow: none;
+}
+
+/* Container styles */
+#gameList {
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* centers all groups horizontally */
+  gap: 1rem; /* space between groups */
+  padding: 2rem;
+}
+
+/* Folder container */
+.game-folder {
+  width: 80%;
+  display: flex;
+  flex-direction: column;
+  align-items: center; /* center inside each folder */
+  border: 1px solid #ccc;
+  border-radius: 12px;
+  padding: 1rem;
+  background: rgba(0,0,0,0.2);
+}
+
+/* Header styles */
+.game-folder h2 {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  user-select: none;
+  margin: 0 0 1rem 0;
+  font-size: 1.5rem;
+}
+
+/* Arrow icon */
+.arrow {
+  display: inline-block;
+  margin-right: 0.5rem;
+  transition: transform 0.3s ease;
+}
+
+/* Folder games container */
+.folder-games {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  width: 100%;
+}
+
+/* Game card */
+.game-card {
+  background: #222;
+  color: #fff;
+  padding: 1rem;
+  border-radius: 8px;
+  width: 180px;
+  text-align: center;
+}
